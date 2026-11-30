@@ -10,7 +10,7 @@ Currently open to **Entry-Level Software Developer, Python Developer, and AI/ML 
 
 - **Languages:** Python, Core Java,SQL
 - **Backend:** Django, Django REST Framework, REST API Development
-- **Frontend:** React.js, HTML5, CSS3, Tailwind CSS
+- **Frontend:** React.js, HTML5, CSS3
 - **AI/ML:** Machine Learning, Pandas, NumPy, Scikit-learn, TensorFlow
 - **Generative AI:** GenAI, LLMs, Prompt Engineering
 - **Databases:** MySQL, PostgreSQL, MongoDB Atlas
