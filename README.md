@@ -35,7 +35,6 @@ Currently open to **Entry-Level Software Developer, Python Developer, and AI/ML 
 - **Email:** prasadmagdum307@gmail.com
 - **LinkedIn:** [linkedin.com/in/pmagdum](https://www.linkedin.com/in/pmagdum/)
 - **Portfolio:** [prasad-magdum-1166.netlify.app](https://prasad-magdum-1166.netlify.app/)
-- **GitHub:** [github.com/prasadmagdum](https://github.com/prasadmagdum)
 
 ---
 Always learning, building, and exploring new technologies!
