@@ -14,7 +14,7 @@ Currently open to **Entry-Level Software Developer, Python Developer, and AI/ML 
 - **Tools:** Git, GitHub, Postman, Thunder Client, VS Code
 
 ### -Experience
-**Clever-Ground Technologies | Backend Developer Intern **
+** Clever-Ground Technologies | Backend Developer Intern **
 - Developed REST APIs for a production Learning Management System using Django REST Framework.
 - Implemented role-based access control for students, staff, and admins.
 - Tested and debugged API endpoints to improve reliability.
