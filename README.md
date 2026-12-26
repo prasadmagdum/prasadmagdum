@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Prasad Magdum</h1>
+<h1 align="center">Hi , I'm Prasad Magdum</h1>
 
 <p align="center">
   <b>Computer Science (AI &amp; ML) Graduate · Python Developer · AI/ML Enthusiast</b>
@@ -12,15 +12,15 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I'm a Computer Science graduate specializing in AI & Machine Learning who enjoys building things end-to-end, from REST APIs to user-friendly interfaces and AI-powered applications.
 
-💼 **Open to entry-level Software Developer, Python Developer and AI/ML Engineer opportunities.**
+**Open to entry-level Software Developer, Python Developer and AI/ML Engineer opportunities.**
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 **Programming**
 
@@ -71,7 +71,7 @@ I'm a Computer Science graduate specializing in AI & Machine Learning who enjoys
 
 ---
 
-## 💻 Experience
+##  Experience
 
 ### Backend Developer Intern · Clever-Ground Technologies
 
@@ -81,7 +81,7 @@ I'm a Computer Science graduate specializing in AI & Machine Learning who enjoys
 
 ---
 
-## 📌 Featured Projects
+##  Featured Projects
 
 | Project | Description |
 | --- | --- |
