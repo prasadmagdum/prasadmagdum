@@ -5,13 +5,13 @@ I'm a Computer Science graduate specializing in AI & Machine Learning who enjoys
 Currently open to **Entry-Level Software Developer, Python Developer, and AI/ML Engineer opportunities.**
 
 ### -Technical Skills
-- **Languages:** Python, Core Java,SQL
-- **Backend:** Django, Django REST Framework, REST API Development
-- **Frontend:** React.js, HTML5, CSS3
-- **AI/ML:** Machine Learning, Pandas, NumPy, Scikit-learn, TensorFlow
-- **Generative AI:** GenAI, LLMs, Prompt Engineering
-- **Databases:** MySQL, PostgreSQL, MongoDB Atlas
-- **Tools:** Git, GitHub, Postman, Thunder Client, VS Code
+**Programming:** Python, Core Java, SQL 
+**AI/ML:** Machine Learning, Scikit-learn, TensorFlow, Pandas, NumPy, NLP 
+**Generative AI:** LLMs, RAG, LangChain, LangGraph, Prompt Engineering, Vector Databases 
+**Backend:** Django, Django REST Framework, REST API Design, JWT 
+**Databases:** PostgreSQL, MySQL, MongoDB Atlas 
+**Core CS Fundamentals:** Object-Oriented Programming (OOP), Data Structures & Algorithms, DBMS 
+**Tools & Testing:** Git, GitHub, GitLab, Postman, Thunder Client
 
 ### -Experience
 **Clever-Ground Technologies | Backend Developer Intern**
