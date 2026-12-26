@@ -81,7 +81,7 @@ I'm a Computer Science graduate specializing in AI & Machine Learning who enjoys
 
 ---
 
-##  Featured Projects
+##  Projects
 
 | Project | Description |
 | --- | --- |
